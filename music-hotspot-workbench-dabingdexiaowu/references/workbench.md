@@ -8,7 +8,7 @@
 
 | 设置 | 取值 |
 | --- | --- |
-| preset | `xiaowu` 墨黑，`paper` 米纸 |
+| preset | `pink` 小屋粉点（默认），`xiaowu` 墨黑，`paper` 米纸 |
 | accent | 例如 `#FFC200` |
 | density | `comfortable` 舒展，`compact` 紧凑 |
 | layout | `columns` 并排，`stacked` 纵排 |

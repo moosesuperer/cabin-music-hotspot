@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-preset="xiaowu" data-density="comfortable" data-layout="columns" data-font="ink">
+<html lang="zh-CN" data-preset="pink" data-density="comfortable" data-layout="columns" data-font="ink">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -228,6 +228,63 @@ a { color: inherit; text-underline-offset: 3px; }
 .cabin-notes {padding:12px 0 0}.cabin-notes summary {cursor:pointer;width:fit-content;color:var(--accent-text,var(--accent));font-weight:700}.cabin-notes h3 {margin:13px 0 4px;font-size:17px}.cabin-notes a {color:var(--accent-text,var(--accent))}
 .cabin-strip {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.cabin-strip figure {margin:0;min-width:0}.cabin-strip img {display:block;width:100%;aspect-ratio:2.2;object-fit:cover;object-position:50% 63%;border-radius:4px}.cabin-strip figcaption {font-size:12px;color:var(--quiet);margin-top:5px}
 @media(max-width:680px){.cabin-cover {grid-template-columns:1fr;margin-top:12px}.cover-copy {padding:18px 20px}.cover-copy h2 {font-size:clamp(36px,9vw,51px);margin:8px 0}.cover-copy p.cover-deck {font-size:14px}.cover-link {margin-top:10px}.cover-photos {min-height:0;padding:13px 12%;grid-template-columns:1fr 1fr}.cover-photos figure {padding:3px}.cover-photos figure+figure {margin-top:3px}.cover-photos img {aspect-ratio:1.6;object-position:50% 64%}.cover-photos figcaption {font-size:10px;padding:2px}.story-grid {grid-template-columns:1fr;gap:6px}.story-grid article {padding-top:6px}.story-grid h3 {margin-bottom:2px}.cabin-strip {gap:5px}.cabin-strip img {aspect-ratio:.95}.cabin-strip figcaption {font-size:11px}.top .shell{flex-wrap:wrap}}
+:root[data-preset="pink"] {
+  color-scheme: light;
+  --bg: #f8cedd;
+  --panel: #fffafa;
+  --raised: #ffe6ee;
+  --line: #dfb4c4;
+  --ink: #4b2a3c;
+  --quiet: #70475c;
+  --accent: #a23165;
+  --accent-ink: #fff;
+  --seal: #aa3a67;
+  --confetti: radial-gradient(ellipse 9px 8px at 29px 24px, #fff 90%, transparent),
+    radial-gradient(ellipse 5px 5.5px at 95px 72px, #fff 88%, transparent),
+    radial-gradient(ellipse 7px 6px at 145px 34px, #fffc 88%, transparent),
+    radial-gradient(ellipse 3.5px 4px at 51px 119px, #fff 86%, transparent);
+  --dot-spacing: 173px 151px, 137px 183px, 209px 129px, 193px 167px;
+}
+[data-preset="pink"] body {background:var(--bg);background-image:var(--confetti);background-size:var(--dot-spacing)}
+[data-preset="pink"] .cabin-cover {background:#ffebf2;color:#55283e;border:2px solid #fff9;border-radius:26px 32px 24px 30px;box-shadow:0 5px 0 #dfa8ba66}
+[data-preset="pink"] .cabin-cover::before {background-image:var(--confetti);background-size:var(--dot-spacing)}
+[data-preset="pink"] .cover-photos {background-color:#efa9c1;background-image:var(--confetti);background-size:var(--dot-spacing)}
+[data-preset="pink"] .cover-photos figure {background:#fffbfc;color:#693c51;box-shadow:0 5px 14px #a4597259;border-radius:4px}
+[data-preset="pink"] .cover-photos figure::before {background:#fbd9e9dc}
+[data-preset="pink"] .cover-kicker,[data-preset="pink"] .cover-copy h2 em {color:#9b305e}
+[data-preset="pink"] .cover-link {background:#9d3465;color:white;border-radius:99px}
+[data-preset="pink"] .story-grid article {background:#fff5f9;border:1px solid #e7bbca;padding:14px 16px;border-radius:18px;box-shadow:0 2px 0 #deb6c5}
+[data-preset="pink"] .cover-copy h2 {text-shadow:0 2px #fff}
+[data-preset="pink"] .tabs-wrap {background:#fbe1eb}
+[data-preset="pink"] .card {border-radius:15px;box-shadow:0 2px 0 #deb6c580}
+[data-preset="pink"] .group-head {border-radius:14px 14px 0 0}
+[data-preset="pink"] .sources {background:var(--panel)}
+[data-preset="pink"] .control,[data-preset="pink"] .song-action {border-radius:12px}
+.study-guides {margin:24px auto}
+.study-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.study-card {padding:clamp(14px,2.3vw,24px);border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink)}
+.study-map {margin:0}
+.study-map figcaption {font:700 clamp(19px,2.2vw,25px)/1.35 var(--display);margin:0 0 14px}
+.map-branches {display:grid;grid-template-columns:minmax(72px,.58fr) 25px minmax(0,1.65fr);align-items:center}
+.map-root {position:relative;padding:9px 6px;border-radius:14px;text-align:center;background:var(--accent);color:var(--accent-ink);font-weight:750}
+.map-root::after {content:"";position:absolute;left:100%;top:50%;width:13px;border-top:2px solid var(--line)}
+.map-branches ul {grid-column:3;list-style:none;margin:0;padding:0}
+.map-branches li {position:relative;padding:5px 0 5px 0;line-height:1.45}
+.map-branches li::before,.map-branches li::after {content:"";position:absolute;left:-13px}
+.map-branches li::before {top:0;bottom:0;border-left:2px solid var(--line)}
+.map-branches li:first-child::before {top:50%}
+.map-branches li:last-child::before {bottom:50%}
+.map-branches li::after {top:50%;width:13px;border-top:2px solid var(--line)}
+.map-leaf {display:block;border-radius:11px;background:var(--raised);padding:6px 10px}
+.map-leaf b,.map-leaf small {display:block}
+.map-leaf small {font-size:12px;color:var(--quiet)}
+.evidence-table {width:100%;margin-top:18px;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.evidence-table caption {text-align:left;font-weight:750;padding-bottom:6px}
+.evidence-table th,.evidence-table td {text-align:left;border-bottom:1px solid var(--line);padding:6px 8px}
+.evidence-table thead {color:var(--quiet);background:var(--raised)}
+.evidence-table td:last-child,.evidence-table th:last-child {text-align:right}
+@media(max-width:780px){.study-columns{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -243,7 +300,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <details class="appearance">
         <summary class="control">外观</summary>
         <div class="appearance-panel">
-          <label>配色 <select class="control" id="theme-preset"><option value="xiaowu">墨黑</option><option value="paper">米纸</option></select></label>
+          <label>配色 <select class="control" id="theme-preset"><option value="pink">小屋粉点</option><option value="xiaowu">墨黑</option><option value="paper">米纸</option></select></label>
           <label>强调色 <input class="control" aria-label="强调色" id="theme-accent" type="color"></label>
           <label>留白 <select class="control" id="theme-density"><option value="comfortable">舒展</option><option value="compact">紧凑</option></select></label>
           <label>音乐版式 <select class="control" id="theme-layout"><option value="columns">并排</option><option value="stacked">纵排</option></select></label>
@@ -277,6 +334,9 @@ a { color: inherit; text-underline-offset: 3px; }
     <p><a href="https://github.com/moosesuperer/cabin-music-hotspot">查看项目与安装说明 ↗</a>　<a href="https://github.com/moosesuperer/cabin-music-hotspot/raw/refs/heads/main/music-hotspot-workbench-dabingdexiaowu.zip">下载 WorkBuddy Skill ↓</a></p>
   </details>
 </section>
+<section class="shell study-guides" aria-labelledby="guides-title"><h2 id="guides-title" class="story-heading">小屋选歌图解</h2><div class="study-columns"><article class="study-card"><figure class="study-map"><figcaption>从榜单找到候选曲</figcaption><div class="map-branches"><strong class="map-root">选哪首歌</strong><ul><li><span class="map-leaf"><b>看榜位</b><small>同一首歌出现在哪些榜？</small></span></li><li><span class="map-leaf"><b>核版本</b><small>歌手和录音版本对得上吗？</small></span></li><li><span class="map-leaf"><b>听副歌</b><small>哪一段适合小屋的吉他编制？</small></span></li></ul></div></figure>
+ <table class="evidence-table"><caption>《天龙八部之宿敌》 · 12 月 5 日归档</caption><thead><tr><th scope="col">榜单</th><th scope="col">许嵩版排名</th></tr></thead><tbody><tr><th scope="row">汽水热歌</th><td>第 1 名</td></tr><tr><th scope="row">QQ 抖音热歌</th><td>第 5 名</td></tr><tr><th scope="row">网易云热歌</th><td>第 5 名</td></tr></tbody></table></article><article class="study-card"><figure class="study-map"><figcaption>从候选曲找到弹唱角度</figcaption><div class="map-branches"><strong class="map-root">怎么唱</strong><ul><li><span class="map-leaf"><b>盲听一句</b><small>用同一句副歌听三个版本。</small></span></li><li><span class="map-leaf"><b>对照唱法</b><small>记下换气、落字和节奏差别。</small></span></li><li><span class="map-leaf"><b>试唱一遍</b><small>选合适的调，再试吉他伴奏。</small></span></li></ul></div></figure>
+ <table class="evidence-table"><caption>《白日梦醒》 · 12 月 4 日酷狗识曲榜</caption><thead><tr><th scope="col">演唱版本</th><th scope="col">识曲榜排名</th></tr></thead><tbody><tr><th scope="row">周太初</th><td>第 1 名</td></tr><tr><th scope="row">莫文文</th><td>第 3 名</td></tr><tr><th scope="row">郭野大叔</th><td>第 9 名</td></tr></tbody></table></article></div></section>
 <div class="tabs-wrap" id="navigation">
   <nav class="shell" aria-label="日报板块">
     <div class="tabs" role="tablist" aria-label="日报板块">
@@ -330,8 +390,8 @@ a { color: inherit; text-underline-offset: 3px; }
   const ids = ['music', 'topics', 'video', 'directory'];
   const categories = {multi: '多榜热门', rising: '飙升与新进', bgm: '配乐 BGM'};
   const themeFields = ['preset', 'density', 'layout', 'font', 'accent'];
-  const themeChoices = {preset: ['xiaowu', 'paper'], density: ['comfortable', 'compact'], layout: ['columns', 'stacked'], font: ['ink', 'system']};
-  const presetAccent = {xiaowu: '#ffca2b', paper: '#855323'};
+  const themeChoices = {preset: ['pink', 'xiaowu', 'paper'], density: ['comfortable', 'compact'], layout: ['columns', 'stacked'], font: ['ink', 'system']};
+  const presetAccent = {pink: '#a23165', xiaowu: '#ffca2b', paper: '#855323'};
   const tabs = ids.map((id) => byId('tab-' + id));
   const dateChoice = byId('date-choice');
   const older = byId('older');
@@ -682,7 +742,7 @@ a { color: inherit; text-underline-offset: 3px; }
     Object.keys(themeChoices).forEach((key) => { root.dataset[key] = selectedTheme[key]; });
     root.style.setProperty('--accent', accent);
     root.style.setProperty('--accent-ink', level > .179 ? '#140f07' : '#fffaf0');
-    const contrast = selectedTheme.preset === 'paper' ? 1 / (level + .05) : (level + .05) / .065;
+    const contrast = selectedTheme.preset === 'xiaowu' ? (level + .05) / .065 : 1 / (level + .05);
     root.style.setProperty('--accent-text', contrast < 4.5 ? 'var(--ink)' : accent);
     themeFields.forEach((key) => { byId('theme-' + key).value = key === 'accent' ? accent : selectedTheme[key]; });
   }

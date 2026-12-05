@@ -22,7 +22,7 @@ OUTPUT_NAME = "热点监控工作台.html"
 DATE_PATTERN = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 METRIC_PATTERN = re.compile(r"(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]+)?\s*(?:万|亿)?")
 THEME_OPTIONS = {
-    "preset": ("xiaowu", "paper"),
+    "preset": ("pink", "xiaowu", "paper"),
     "density": ("comfortable", "compact"),
     "layout": ("columns", "stacked"),
     "font": ("ink", "system"),
