@@ -4,7 +4,7 @@
 
 ![成都分舵选歌手记封面，门前夜景与现场弹唱合影](docs/选歌手记.jpg)
 
-[打开 WorkBuddy 工作台](https://workbuddy.link/p/bxNf4fwovrAHp3NKYKjK9f)　·　[打开网页版日报](https://moosesuperer.github.io/cabin-music-hotspot/)　·　[下载 WorkBuddy Skill](music-hotspot-workbench-dabingdexiaowu.zip)
+[打开 WorkBuddy 工作台](https://workbuddy.link/p/bxNf4fwovrAHp3NKYKjK9f)　·　[打开网页版日报](https://moosesuperer.github.io/cabin-music-hotspot/)　·　[下载「音乐热点监控平台 · 大冰的小屋」技能包](https://github.com/moosesuperer/cabin-music-hotspot/raw/refs/heads/main/音乐热点监控平台（大冰的小屋）.zip)
 
 ## 开唱之前，先挑一首值得排的歌
 
